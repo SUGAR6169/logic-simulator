@@ -1,0 +1,4 @@
+A INPUT - -
+G1 AND A B
+OUT OUTPUT G1 -
+B INPUT - -

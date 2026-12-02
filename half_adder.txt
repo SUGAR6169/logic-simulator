@@ -1,0 +1,8 @@
+# Half Adder Netlist
+# A, B are inputs; Sum and Cout are outputs
+A INPUT - -
+B INPUT - -
+G_XOR XOR A B
+G_AND AND A B
+Sum OUTPUT G_XOR -
+Cout OUTPUT G_AND -

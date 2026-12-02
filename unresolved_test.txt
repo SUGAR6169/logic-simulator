@@ -1,0 +1,4 @@
+# Unresolved Wire Test
+A INPUT - -
+G1 AND A MISSING_WIRE
+OUT OUTPUT G1 -

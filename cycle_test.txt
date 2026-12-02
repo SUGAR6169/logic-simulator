@@ -1,0 +1,5 @@
+# Cycle Test Netlist (Feedback loop: G1 -> G2 -> G1)
+A INPUT - -
+G1 AND A G2
+G2 OR G1 A
+OUT OUTPUT G1 -

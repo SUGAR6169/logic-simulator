@@ -1,0 +1,13 @@
+# Full Adder Netlist
+# Inputs: A, B, Cin
+# Outputs: Sum, Cout
+A INPUT - -
+B INPUT - -
+Cin INPUT - -
+X1 XOR A B
+S XOR X1 Cin
+A1 AND A B
+A2 AND X1 Cin
+C OR A1 A2
+Sum OUTPUT S -
+Cout OUTPUT C -
